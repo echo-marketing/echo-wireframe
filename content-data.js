@@ -100,7 +100,7 @@ window.ECHO_CONTENTS = [
   "area": "TECH",
   "areaKo": "테크",
   "kind": "AI 솔루션",
-  "title": "마케팅 전문성을 내재화한 AI 에이전트",
+  "title": "시니어마케터의 전문성을 내재화한 AI 에이전트",
   "sub": "20년 이상 축적한 마케팅 전문성과 데이터, 시니어 마케터의 판단 체계를 AI에 결합해 마케팅 분석부터 전략적 의사결정까지 지원하는 기술",
   "tags": [
    "tech:ai-solution"

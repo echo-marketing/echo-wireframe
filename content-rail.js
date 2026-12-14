@@ -2,6 +2,7 @@
    공통 콘텐츠 슬라이드 (WORK · TECH · CAREER 하단)
    - 10개 상세 콘텐츠를 한곳에서 관리하고 각 페이지에 같은 방식으로 노출
    - data-focus="tech|work"     : 해당 페이지와 관련된 콘텐츠를 앞쪽에 배치
+   - data-layout="grid"      : 슬라이드 대신 전체 콘텐츠를 한 번에 그리드로 노출 (WORK)
    - data-kind-tabs="1"         : 성공사례 / 인사이트 분류 탭 추가 (WORK)
    - 페이지 어디서든 a[data-kind] / a[data-area] 클릭 시 해당 분류로 이동
    ========================================================= */
@@ -12,6 +13,8 @@
 
   document.querySelectorAll('.crail').forEach(function(root){
     var focus = root.dataset.focus || '';
+    var grid = root.dataset.layout === 'grid';
+    if(grid) root.classList.add('is-grid');
     var state = {area:'전체', kind:'전체'};
     var order = DATA.slice();
     if(focus==='tech') order.sort(function(a,b){return (b.area==='TECH')-(a.area==='TECH')});
@@ -52,6 +55,7 @@
     }
     function step(){var c=track.querySelector('.crail-card');return c?c.getBoundingClientRect().width+20:300}
     function update(){
+      if(grid){ count.textContent = '총 ' + track.children.length + '개'; return; }
       var max = track.scrollWidth - track.clientWidth;
       var n = track.children.length;
       var first = n ? Math.min(n, Math.round(track.scrollLeft/step())+1) : 0;

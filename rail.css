@@ -40,3 +40,9 @@
 .cms-item a:hover img{transform:scale(1.04)}
 .cms-item a:hover h3{color:#2454d8}
 .cms-more{display:inline-block;margin-top:4px;font-size:13px;font-weight:bold}
+/* WORK: 전체 콘텐츠를 한 번에 보여주는 그리드 */
+.crail.is-grid .crail-btn,.crail.is-grid .crail-bar{display:none}
+.crail.is-grid .crail-track{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 24px;overflow:visible;scroll-snap-type:none;cursor:auto;padding-bottom:0}
+.crail.is-grid .crail-card{user-select:auto}
+@media(max-width:900px){.crail.is-grid .crail-track{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.crail.is-grid .crail-track{grid-template-columns:1fr;gap:36px}}
