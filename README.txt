@@ -1,7 +1,7 @@
 ECHO Marketing 홈페이지 와이어프레임 v2 (핵심 콘텐츠 10개 반영)
 
 ■ 구성 (총 17페이지)
-- 기본 페이지 7개: index.html(HOME), about.html, work.html, tech.html, career.html, news.html(NEWSROOM), contact.html
+- 기본 페이지 7개: index.html(HOME), about.html, work.html, tech.html, career.html, news.html(NEWS), contact.html
 - 콘텐츠 상세 10개: content-01.html ~ content-10.html
   · ENTERPRISE 01~04 / COMMERCE 05~06 / GLOBAL 07~08 / TECH 09~10
 - 공통 리소스 (폴더 없이 같은 위치에 둠)
